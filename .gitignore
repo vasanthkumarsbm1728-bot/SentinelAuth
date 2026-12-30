@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.pytest_cache/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+*.key
+secrets.json
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Frontend dependencies
+frontend/node_modules/
+
+# Build files
+frontend/dist/
+dist/
+build/
+
+# OS files
+.DS_Store
+
+# Logs
+*.log
